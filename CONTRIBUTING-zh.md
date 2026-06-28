@@ -261,3 +261,6 @@ comet-handoff.sh <- comet-state.sh (写入 handoff_context/handoff_hash)
 - 保持 `.npmignore` 准确，避免 source-only 文件和本地配置发布到 npm。
 - 保持 `.gitignore` 覆盖 secret、凭据和 IDE 特定文件。
 - 使用用户提供的 change name 作为文件路径前，必须校验 path traversal。
+
+
+
